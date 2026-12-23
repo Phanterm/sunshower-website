@@ -1,0 +1,10 @@
+---
+name:
+position:
+image_path:
+social:
+blurb:
+skills:
+likes:
+flair:
+---

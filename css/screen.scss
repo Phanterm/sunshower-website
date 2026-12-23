@@ -1,0 +1,40 @@
+---
+---
+
+$pattern-red: "{{ site.baseurl }}/images/pattern-red.png";
+$pattern-green: "{{ site.baseurl }}/images/pattern-green.png";
+$pattern-yellow: "{{ site.baseurl }}/images/pattern-yellow.png";
+$pattern-blue: "{{ site.baseurl }}/images/pattern-blue.png";
+$screenshot-buttons: "{{ site.baseurl }}/images/screenshot-buttons.svg";
+
+$brand-color: rgb(248, 10, 192);
+$brand-color-red: #F95D62;
+$brand-color-yellow: #b99546;
+$brand-color-green: #40b074;
+$brand-color-blue: #46adcf;
+
+$link-color: rgb(248, 10, 192);
+$link-color-red: #F95D62;
+$link-color-yellow: #FCDDAD;
+$link-color-green: #63FFAB;
+$link-color-blue: #56CCF2;
+
+$html-background-color: #0b0b0b;
+$secondary-brand-color: #FFC461;
+$middle-gradient-color: mix($brand-color, $secondary-brand-color, 95%);
+
+// Breakpoints
+$tablet: "(min-width: 450px)";
+$mid-point: "(min-width: 620px)";
+$desktop: "(min-width: 768px)";
+
+$section-rotation: 5deg;
+
+@import "elements";
+@import "layout";
+@import "contact";
+@import "blog";
+@import "forms";
+@import "navigation";
+@import "footer";
+@import "cloudcannon";

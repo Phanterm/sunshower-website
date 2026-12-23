@@ -1,0 +1,43 @@
+---
+title: Urban
+theme: red
+---
+
+<section class="theme-{{ page.theme | default: 'default' }} diagonal">
+	<div class="container">
+		<h2 class="editable">WEATHERING THE STORM</h2>
+		<p class="subtext editable"><i>Sunshower</i> is a boutique cooperative founded upon the idea of celebrating the craft of game development, as well as those who practice this craft.</p>
+		<!-- <p><a class="button alt" href="{{ site.baseurl }}/contact/">Who We Are</a></p> -->
+	</div>
+</section>
+
+<section class="diagonal patterned-{{ page.theme | default: 'default' }}">
+	<div class="container halves">
+		<div class="infobox">
+			<h3 class="editable">COMING SOON</h3>
+			<p class="editable">Read more about our upcoming flagship title, <i>Coruncopia</i>.</p>
+			<p class="editable"><a class="link-{{ page.theme | default: 'default' }}" href="{{ site.baseurl }}/projects/">Learn More &rarr;</a></p>
+		</div>
+		<div>
+			<ul class="image-grid">
+				{% for client in site.clients limit: 4 %}
+					<li><a class="link-{{ page.theme | default: 'default' }}" href="{{ site.baseurl }}{{ client.url }}"><img src="{% include relative-src.html src=client.image_path %}"></a></li>
+				{% endfor %}
+			</ul>
+		</div>
+	</div>
+</section>
+
+<section class="diagonal alternate">
+	<div class="container halves">
+		<div>
+			<ul class="image-list">
+				<li><img src="{{ site.baseurl }}/images/nogenai-seal-shadow.webp" width="500" style="margin-bottom: 0px;"></li>
+			</ul>
+		</div>
+		<div>
+			<h3 class="editable">HAND-CRAFTED, NOW AND FOREVER</h3>
+			<p class="editable">We believe that sustainability and ethical development practices go hand in hand. As such, we use <b>zero</b> generative AI tools in our workflow, and adhere to strict no-AI clauses for any outsourced contract work relating to our games.</p> 
+		</div>
+	</div>
+</section>

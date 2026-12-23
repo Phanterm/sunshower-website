@@ -1,0 +1,165 @@
+.nav-open {
+	header {
+		background: #444;
+		z-index: 10;
+
+		@media #{$mid-point} {
+			background: none;
+		}
+	}
+
+	nav {
+		margin: 20px 0 0 0;
+		border: 0;
+
+		a {
+			display: block;
+		}
+
+		@media #{$mid-point} {
+			border: 0;
+			padding: 0 20px;
+
+			a {
+				display: inline;
+			}
+		}
+	}
+}
+
+nav {
+	text-transform: uppercase;
+	font-size: 0.8em;
+	width: 100%;
+
+	ul {
+		margin: 0;
+		padding: 0;
+	}
+
+	li {
+		display: block;
+	}
+
+	@media #{$mid-point} {
+		text-align: right;
+		position: absolute;
+		top: 0;
+		right: 0;
+		padding: 0 20px;
+
+		li {
+			display: inline-block;
+		}
+	}
+
+	a {
+		margin: 0 3px;
+		padding: 20px 10px;
+		color: rgba(255, 255, 255, 0.8);
+		transition: 0.2s ease-in-out;
+		display: none;
+		font-size: 1.5rem;
+
+		@media #{$mid-point} {
+			border-bottom: 2px solid rgba(255, 255, 255, 0);
+			display: block;
+			padding: 10px;
+		}
+
+		&.nav-toggle {
+			display: inline;
+			position: absolute;
+			right: 10px;
+			top: -22px;
+			font-size: 1.9em;
+			border: 0;
+
+			@media #{$mid-point} {
+				display: none;
+			}
+
+			&:hover {
+				border: 0;
+			}
+		}
+	}
+
+
+	a.nav-default:hover {
+		background-color: #fff;
+		color: #F95D62;
+	}
+
+	a.nav-red:hover {
+		background-color: #fff;
+		color: $brand-color-red;
+	}
+
+	a.nav-blue:hover {
+		background-color: #fff;
+		color: $brand-color-blue;
+	}
+
+	a.nav-green:hover {
+		background-color: #fff;
+		color: $brand-color-green;
+	}
+
+	a.nav-yellow:hover {
+		background-color: #fff;
+		color: $brand-color-yellow;
+	}
+
+	@media #{$mid-point} {
+		a.highlight.nav-default {
+			border: 1px #ccc solid;
+			border-radius: 5px;
+
+			&:hover {
+				background: #ffffff;
+				color: purple; //goat
+			}
+		}
+		a.highlight.nav-red {
+			border: 1px #ccc solid;
+			border-radius: 5px;
+
+			&:hover {
+				background: #ffffff;
+				color: $brand-color-red;
+			}
+		}
+		a.highlight.nav-green {
+			border: 1px #ccc solid;
+			border-radius: 5px;
+
+			&:hover {
+				background: #ffffff;
+				color: $brand-color-green;
+			}
+		}
+		a.highlight.nav-blue {
+			border: 1px #ccc solid;
+			border-radius: 5px;
+
+			&:hover {
+				background: #ffffff;
+				color: $brand-color-blue;
+			}
+		}
+		a.highlight.nav-yellow {
+			border: 1px #ccc solid;
+			border-radius: 5px;
+
+			&:hover {
+				background: #ffffff;
+				color: $brand-color-yellow;
+			}
+		}
+	}
+
+	a.active {
+		color: #fff;
+	}
+}

@@ -1,0 +1,11 @@
+links:
+- name: Projects
+  link: /portfolio/
+- name: Blog
+  link: /blog/
+- name: About
+  link: /about/
+- name: Press Kit
+  link: /presskit/
+- name: Contact
+  link: /contact/

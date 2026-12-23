@@ -1,0 +1,22 @@
+---
+title: About
+heading: About Us
+subtitle: Who we are, and what we do.
+theme: yellow
+---
+
+<section class="diagonal patterned-{{ page.theme | default: 'default' }}">
+	<div class="container about">
+		<p>Sunshower is a boutique game development studio created to fulfill the need for high quality, lovingly hand-crafted experiences. We're made up of industry vets who know how to analyze and understand current and historical trends, and we pride ourselves on these abilities to chart our course.</p>
+		<p>Our mission is simple: deliver iconic games that will withstand the test of time.</p>
+		<p>Part of achieving and sustaining that mission statement is our philosophy -- to weather the storm in a demanding industry that changes every day.</p>
+	</div>
+	<div class="container">
+	    <p class="editor-link" style="text-align: center;"><a class="link-{{ page.theme | default: 'default' }}"  href="cloudcannon:collections/_staff_members/" class="btn"><strong>&#9998;</strong>Manage Staff members</a></p>
+		<ul class="image-grid">
+			{% for member in site.staff_members %}
+				<li>{% include staff-member.html member=member %}</li>
+			{% endfor %}
+		</ul>
+	</div>
+</section>
