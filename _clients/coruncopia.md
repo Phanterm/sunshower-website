@@ -2,9 +2,9 @@
 name: Coruncopia
 subtitle: At the beginning of one world and the end of another...
 external_url: 
-image_path: /images/clients/coruncopia/corun1.png
+image_path: /images/projects/coruncopia/corun1.png
 theme: green
-thumbnails: [ /images/clients/coruncopia/corun2.png, /images/clients/coruncopia/corun3.png, /images/clients/coruncopia/corun4.webp, /images/clients/coruncopia/corun5.webp]
+thumbnails: [ /images/projects/coruncopia/corun2.png, /images/projects/coruncopia/corun3.png, /images/projects/coruncopia/corun4.webp, /images/projects/coruncopia/corun5.webp]
 ---
 
 A top-down action RPG where you take control of Nil, a mysterious old druid on a mission to defend the world of Coruncopia against invaders from the human realm. 

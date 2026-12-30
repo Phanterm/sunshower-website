@@ -4,10 +4,10 @@ theme: blue
 ---
 {% assign blog = site.pages | where: "path", "blog/index.html" | first %}
 
-<section class="theme-{{ page.theme | default: 'default' }} diagonal">
+<section class="theme-blue diagonal">
 	<div class="container">
 		{% if blog.heading %}
-		<h2><a class="link-{{ page.theme | default: 'default' }}" href="{{ site.baseurl }}/blog/">{{ blog.heading }}</a> / {{ page.title | capitalize }}</h2>
+		<h2><a class="link-blue" href="{{ site.baseurl }}/blog/">{{ blog.heading }}</a> / {{ page.title | capitalize }}</h2>
 		{% endif %}
 		{% if blog.subtitle %}
 			<p class="subtext">{{ blog.subtitle }}</p>
@@ -15,7 +15,7 @@ theme: blue
 	</div>
 </section>
 
-<section class="diagonal patterned-{{ page.theme | default: 'default' }}">
+<section class="diagonal patterned-blue">
 	<div class="text-container">
 		<ul class="blog-posts">
 			{% include list-posts.html posts=page.posts %}

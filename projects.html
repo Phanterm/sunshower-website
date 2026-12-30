@@ -7,7 +7,6 @@ theme: green
 
 <section class="diagonal patterned-{{ page.theme | default: 'default' }}">
 	<div class="container">
-	    <p class="editor-link" style="text-align: center;"><a class="link-{{ page.theme | default: 'default' }}" href="cloudcannon:collections/_clients/" class="btn"><strong>&#9998;</strong> Manage Clients</a></p>
 		<ul class="image-grid grid-{{ page.theme | default: 'default' }}">
 			{% for client in site.clients %}
 				<li>
