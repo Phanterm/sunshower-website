@@ -2,29 +2,28 @@
   links:
     - name: Home
       link: /
-    - name: Portfolio
-      link: /portfolio/
+    - name: Projects
+      link: /projects/
     - name: Blog
       link: /blog/
     - name: About
       link: /about/
+    - name: Press Kit
+      link: /presskit/build/index.html
     - name: Contact
-      link: /contact/
+      link: mailto:hunter@studiosunshower.com
+      #link: /contact/
 - title: Social
   links:
-    - name: Facebook
-      link: https://facebook.com/cloudcannon/
-      social_icon: Facebook
+    - name: Bluesky
+      link: https://bsky.app/profile/phanterm.bsky.social
+      social_icon: Bluesky
       new_window: true
-    - name: Twitter
-      link: https://twitter.com/cloudcannon/
-      social_icon: Twitter
+    - name: Github
+      link: https://github.com/Phanterm
+      social_icon: Github
       new_window: true
-    - name: Instagram
-      link: https://instagram.com/
-      social_icon: Instagram
-      new_window: true
-    - name: LinkedIn
-      link: https://nz.linkedin.com/company/cloud-cannon
-      social_icon: LinkedIn
+    - name: Discord
+      link: https://discord.gg/4M3wsEBbRG
+      social_icon: Discord
       new_window: true

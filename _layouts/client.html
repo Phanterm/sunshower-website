@@ -2,12 +2,12 @@
 layout: default
 theme: green
 ---
-{% assign portfolio = site.pages | where: "path", "portfolio.html" | first %}
+{% assign projects = site.pages | where: "path", "projects.html" | first %}
 
 <section class="theme-green diagonal">
 	<div class="container">
-		{% if portfolio.heading %}
-		<h2><a class="link-green" href="{{ site.baseurl }}/portfolio/">{{ portfolio.heading }}</a> / {{ page.title | capitalize }}</h2>
+		{% if projects.heading %}
+		<h2><a class="link-green" href="{{ site.baseurl }}/projects/">{{ projects.heading }}</a> / {{ page.title | capitalize }}</h2>
 		{% endif %}
 		{% if page.subtitle %}
 			<p class="subtext">{{ page.subtitle }}</p>
@@ -15,12 +15,28 @@ theme: green
 	</div>
 </section>
 
-<section class="diagonal">
+<section class="diagonal patterned-blog">
 	<div class="container">
 		<p><img src="{% include relative-src.html src=page.image_path %}" class="screenshot"></p>
 		<div>
 			{{ content }}
 		</div>
+		{% if page.external_url %}
 		<p><a class="link-{{ page.theme | default: 'default' }}" href="{{ page.external_url }}">View {{ page.title }} &rarr;</a></p>
+		{% endif %}
 	</div>
+
+	<div class="container">
+	    <p class="editor-link" style="text-align: center;"><a class="link-{{ page.theme | default: 'default' }}"  href="cloudcannon:collections/_staff_members/" class="btn"><strong>&#9998;</strong>Manage Staff members</a></p>
+		<ul class="screenshot-grid grid-{{ page.theme | default: 'default' }}">
+			{% for pic in page.thumbnails %}
+				<li>
+					<a class="link-{{ page.theme | default: 'default' }}" href="{{ pic }}">
+					<img src="{% include relative-src.html src=pic %}" alt="{{ pic }}">
+					</a>
+				</li>
+			{% endfor %}
+		</ul>
+	</div>
+
 </section>

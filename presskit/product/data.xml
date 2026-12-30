@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<product>
+  <title>Coruncopia</title>
+  <release-date>TBA</release-date>
+  <website>www.studiosunshower.com</website>
+
+  <!-- Link to request press copy: -->
+  <press-copy-request></press-copy-request>
+
+  <platforms>
+    <platform>
+      <name>Steam</name>
+      <link></link>
+    </platform>
+  </platforms>
+
+  <prices>
+    <price>
+      <currency></currency>
+      <value></value>
+    </price>
+  </prices>
+
+  <description>A top-down action RPG where you take control of Nil, a mysterious old druid on a mission to defend the world of Coruncopia against invaders from the human realm. </description>
+
+  <!-- Choose between a single block: -->
+  <history></history>
+
+  <!-- Or multiple blocks: -->
+  <!--
+  <histories>
+    <history>
+      <header></header>
+      <text></text>
+    </history>
+  </histories>
+  -->
+
+  <features>
+    <feature>Modular ability creation system boasting thousands of combinations</feature>
+    <feature>Hi-bit pixel art aesthetic</feature>
+    <feature>Tough, fast-paced combat</feature>
+    <feature>RPG elements allow for deep player expression</feature>
+    <feature>A rich story in a lush, mysterious world</feature>
+    <feature>Seven distinct areas of the world to explore</feature>
+    <feature>An original soundtrack composed by veteran composer Anton Corazza</feature>
+  </features>
+
+  <trailers>
+    <trailer>
+      <name></name>
+
+      <!-- Pick one: -->
+      <!-- <youtube> -->
+        <!-- Video ID only, not the full URL -->
+      <!-- </youtube> -->
+    </trailer>
+  </trailers>
+
+  <!-- You can set your widgets here (optional): -->
+  <widgets>
+    <steam>
+      <!-- Steam ID -->
+      <!-- e.g. 424242 -->
+    </steam>
+    <!-- <humble> -->
+      <!-- Humble Bundle product/id -->
+      <!-- e.g. mysupergame/42AAbB42dC -->
+    <!-- </humble> -->
+    <itch>
+      <!-- itch.io ID -->
+      <!-- e.g. 42424 -->
+    </itch>
+    <!-- <gamejolt> -->
+      <!-- Game Jolt package ID -->
+      <!-- e.g. 4AbCd2Ef -->
+    <!-- </gamejolt> -->
+    <bandcamp>
+      <!-- Bandcamp ID -->
+      <!-- e.g. 4242424242 -->
+    </bandcamp>
+  </widgets>
+
+  <awards>
+    <award>
+      <description></description>
+      <info></info>
+    </award>
+  </awards>
+
+  <quotes>
+    <quote>
+      <description></description>
+      <name></name>
+      <website></website>
+      <link></link>
+    </quote>
+  </quotes>
+
+  <additionals>
+    <additional>
+      <title></title>
+      <description></description>
+      <link></link>
+    </additional>
+  </additionals>
+
+  <credits>
+    <credit>
+      <person>Hunter Dazo-Kennoy</person>
+      <role>Game Director, Gameplay Programmer</role>
+
+      <!-- Optional: -->
+      <website></website>
+    </credit>
+    <credit>
+      <person>Suzanne Dazo-Kennoy</person>
+      <role>Project Manager</role>
+
+      <!-- Optional: -->
+      <website></website>
+    </credit>
+    <credit>
+      <person>Junkyjunco</person>
+      <role>UI Artist</role>
+
+      <!-- Optional: -->
+      <website>https://junkyjunco.com/</website>
+    </credit>
+    <credit>
+      <person>Vicente Nitti</person>
+      <role>Pixel Artist</role>
+
+      <!-- Optional: -->
+      <website>https://www.artstation.com/vnitti</website>
+    </credit>
+    <credit>
+      <person>Alexander "Cannonbreed" McDonald</person>
+      <role>Pixel Artist</role>
+
+      <!-- Optional: -->
+      <website>https://linktr.ee/cannonbreed</website>
+    </credit>
+    <credit>
+      <person>Deryk Buckareff</person>
+      <role>Pixel Artist</role>
+
+      <!-- Optional: -->
+      <website></website>
+    </credit>
+    <credit>
+      <person>Jos Venti</person>
+      <role>Concept Artist, Character Designer, Illustrator</role>
+
+      <!-- Optional: -->
+      <website>https://iffykins.github.io/portfolio/</website>
+    </credit>
+    <credit>
+      <person>Del Northern</person>
+      <role>Concept Artist, Character Designer</role>
+
+      <!-- Optional: -->
+      <website>https://www.artstation.com/miimows</website>
+    </credit>
+    <credit>
+      <person>SephyTCD</person>
+      <role>Concept Artist, Enemy Design</role>
+
+      <!-- Optional: -->
+      <website>https://sephyportfolio.neocities.org/</website>
+    </credit>
+    <credit>
+      <person>Kobold Factory</person>
+      <role>Enemy Design</role>
+
+      <!-- Optional: -->
+      <website>https://koboldfactory.wixsite.com/kobold-factory</website>
+    </credit>
+    <credit>
+      <person>Bukoya</person>
+      <role>Enemy Design</role>
+
+      <!-- Optional: -->
+      <website>https://www.bukoya.com/</website>
+    </credit>
+    <credit>
+      <person>Anton Corazza</person>
+      <role>Composer</role>
+
+      <!-- Optional: -->
+      <website>https://antoncorazza.com/</website>
+    </credit>
+    <credit>
+      <person>apple_blossom, David White, Eric Mack, Hyeve, Levie Drysdale, SuaveZombie, Alice Bottino, Peter Ruibal, TheBestLizard, Helton Yan, Acerola</person>
+      <role>Special Thanks</role>
+
+      <!-- Optional: -->
+      <website></website>
+    </credit>
+  </credits>
+
+  <contacts>
+    <contact>
+      <name>Hunter Dazo-Kennoy</name>
+
+      <!-- Pick one: -->
+      <mail>hunter@studiosunshower.com</mail>
+      <link></link>
+    </contact>
+  </contacts>
+</product>

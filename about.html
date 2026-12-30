@@ -13,7 +13,7 @@ theme: yellow
 	</div>
 	<div class="container">
 	    <p class="editor-link" style="text-align: center;"><a class="link-{{ page.theme | default: 'default' }}"  href="cloudcannon:collections/_staff_members/" class="btn"><strong>&#9998;</strong>Manage Staff members</a></p>
-		<ul class="image-grid">
+		<ul class="image-grid grid-{{ page.theme | default: 'default' }}">
 			{% for member in site.staff_members %}
 				<li>{% include staff-member.html member=member %}</li>
 			{% endfor %}

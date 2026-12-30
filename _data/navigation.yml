@@ -1,11 +1,12 @@
 links:
 - name: Projects
-  link: /portfolio/
+  link: /projects/
 - name: Blog
   link: /blog/
 - name: About
   link: /about/
 - name: Press Kit
-  link: /presskit/
+  link: /presskit/build/index.html
 - name: Contact
-  link: /contact/
+  link: mailto:hunter@studiosunshower.com
+  # link: /contact/

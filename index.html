@@ -1,5 +1,5 @@
 ---
-title: Urban
+title: Home
 theme: red
 ---
 
@@ -19,13 +19,38 @@ theme: red
 			<p class="editable"><a class="link-{{ page.theme | default: 'default' }}" href="{{ site.baseurl }}/projects/">Learn More &rarr;</a></p>
 		</div>
 		<div>
-			<ul class="image-grid">
+			<ul class="image-grid grid-{{ page.theme | default: 'default' }}">
 				{% for client in site.clients limit: 4 %}
 					<li><a class="link-{{ page.theme | default: 'default' }}" href="{{ site.baseurl }}{{ client.url }}"><img src="{% include relative-src.html src=client.image_path %}"></a></li>
 				{% endfor %}
 			</ul>
 		</div>
 	</div>
+	
+	<div class="container twitch">
+		<p style="color:#0B0B0B">WATCH US ON TWITCH!</p>
+		<html>
+		<body>
+			<!-- Add a placeholder for the Twitch embed -->
+			<div id="twitch-embed"></div>
+
+			<!-- Load the Twitch embed JavaScript file -->
+			<script src="https://embed.twitch.tv/embed/v1.js"></script>
+
+			<!-- Create a Twitch.Embed object that will render within the "twitch-embed" element -->
+			<script type="text/javascript">
+			new Twitch.Embed("twitch-embed", {
+				width: 1024,
+				height: 576,
+				channel: "phanterm_",
+				// Only needed if this page is going to be embedded on other websites
+				parent: ["www.studiosunshower.com",]
+			});
+			</script>
+		</body>
+		</html>
+	</div>
+
 </section>
 
 <section class="diagonal alternate">

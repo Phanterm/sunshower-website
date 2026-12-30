@@ -7,11 +7,18 @@
 	}
 }
 
+.blog-item {
+	background-color: #272222c7;
+}
+
 .blog-post {
+	padding: 48px 48px 48px 48px;
+	border-radius: 32px;
+	
 	h3 {
 		margin: 0;
 		a {
-			color: #000;
+			color: $brand-color-blue;
 			text-decoration: none;
 			font-weight: normal;
 			font-size: 1.3em;
