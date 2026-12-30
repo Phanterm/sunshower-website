@@ -81,12 +81,16 @@
     </bandcamp>
   </widgets>
 
+<!-- 
+
   <awards>
     <award>
       <description></description>
       <info></info>
     </award>
   </awards>
+
+
 
   <quotes>
     <quote>
@@ -104,6 +108,7 @@
       <link></link>
     </additional>
   </additionals>
+-->
 
   <credits>
     <credit>
