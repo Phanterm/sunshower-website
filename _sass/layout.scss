@@ -569,9 +569,10 @@ section {
 }
 
 .infobox {
+	box-sizing: border-box;
 	color: #fff;
 	background-color: #272222c7;
-	padding: 48px 48px 48px 48px;
+	padding: 48px;
 	border-radius: 32px;
 }
 
